@@ -8,6 +8,7 @@ descripcion:
   en: "A lightweight JavaScript package that adds a physics-driven balloon animation to any page."
   es: "Un paquete ligero de JavaScript que añade una animación de globos basada en física a cualquier página."
 url: "https://arturbien.github.io/balloons-js/"
+video: "/videos/balloons.webm"
 imagen: "../../assets/balloons.webp"
 orden: 16
 ---

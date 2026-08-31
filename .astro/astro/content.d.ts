@@ -141,6 +141,27 @@ declare module 'astro:content' {
 
 	type ContentEntryMap = {
 		"librerias": {
+"animated-buttons.md": {
+	id: "animated-buttons.md";
+  slug: "animated-buttons";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
+"apertura.md": {
+	id: "apertura.md";
+  slug: "apertura";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
+"auragradients.md": {
+	id: "auragradients.md";
+  slug: "auragradients";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
 "balloons.md": {
 	id: "balloons.md";
   slug: "balloons";
@@ -151,6 +172,20 @@ declare module 'astro:content' {
 "beam.md": {
 	id: "beam.md";
   slug: "beam";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
+"beautiful-ui.md": {
+	id: "beautiful-ui.md";
+  slug: "beautiful-ui";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
+"best-free-fonts.md": {
+	id: "best-free-fonts.md";
+  slug: "best-free-fonts";
   body: string;
   collection: "librerias";
   data: InferEntrySchema<"librerias">
@@ -218,9 +253,23 @@ declare module 'astro:content' {
   collection: "librerias";
   data: InferEntrySchema<"librerias">
 } & { render(): Render[".md"] };
+"iconcreator.md": {
+	id: "iconcreator.md";
+  slug: "iconcreator";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
 "itshover.md": {
 	id: "itshover.md";
   slug: "itshover";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
+"kinetics.md": {
+	id: "kinetics.md";
+  slug: "kinetics";
   body: string;
   collection: "librerias";
   data: InferEntrySchema<"librerias">
@@ -323,6 +372,13 @@ declare module 'astro:content' {
   collection: "librerias";
   data: InferEntrySchema<"librerias">
 } & { render(): Render[".md"] };
+"super-beautiful-toast.md": {
+	id: "super-beautiful-toast.md";
+  slug: "super-beautiful-toast";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
 "theme-toggle.md": {
 	id: "theme-toggle.md";
   slug: "theme-toggle";
@@ -344,9 +400,23 @@ declare module 'astro:content' {
   collection: "librerias";
   data: InferEntrySchema<"librerias">
 } & { render(): Render[".md"] };
+"uisfx.md": {
+	id: "uisfx.md";
+  slug: "uisfx";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
 "uiverse.md": {
 	id: "uiverse.md";
   slug: "uiverse";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
+"vibeprompts.md": {
+	id: "vibeprompts.md";
+  slug: "vibeprompts";
   body: string;
   collection: "librerias";
   data: InferEntrySchema<"librerias">
@@ -361,6 +431,13 @@ declare module 'astro:content' {
 "wissfort.md": {
 	id: "wissfort.md";
   slug: "wissfort";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
+"wissive.md": {
+	id: "wissive.md";
+  slug: "wissive";
   body: string;
   collection: "librerias";
   data: InferEntrySchema<"librerias">
