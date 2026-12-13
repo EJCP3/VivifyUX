@@ -1,0 +1,7 @@
+// vivifyux.wisslabx.com en Cloudflare Workers (solo archivos estáticos). Publicar: pnpm build && npx wrangler deploy
+{
+  "name": "vivifyux",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "dist", "html_handling": "drop-trailing-slash", "not_found_handling": "none" },
+  "routes": [{ "pattern": "vivifyux.wisslabx.com", "custom_domain": true }]
+}
