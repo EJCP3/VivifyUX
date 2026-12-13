@@ -9,3 +9,4 @@ desing.md
 /scripts/
 dist/
 .astro/
+.wrangler/
