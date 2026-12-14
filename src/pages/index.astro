@@ -4,6 +4,7 @@ import Base from "../layouts/Base.astro";
 import Tile from "../components/Tile.astro";
 import FilterIsland from "../components/FilterIsland.astro";
 import { CATEGORIAS, IDIOMA_BASE, PALABRAS_HERO, t } from "../i18n";
+import { promptParaIA } from "../lib/catalogo-ia";
 
 const L = IDIOMA_BASE;
 
@@ -48,6 +49,13 @@ const porCategoria = categorias.map((c) => ({
   nombre: c,
   total: libs.filter((l) => l.data.categoria === c).length,
 }));
+
+/* --- el prompt para IA en los dos idiomas: viaja en data-en/data-es y el
+   cambio de idioma lo reescribe como cualquier otro texto --- */
+const promptIA = {
+  en: promptParaIA(libs, "en", Astro.site!),
+  es: promptParaIA(libs, "es", Astro.site!),
+};
 ---
 
 <Base>
@@ -165,6 +173,38 @@ const porCategoria = categorias.map((c) => ({
   </section>
 
 
+
+  <!-- ===== para IA: el catálogo listo para pegarle a un asistente ===== -->
+  <section class="section ia" id="para-ia">
+    <div class="section__inner">
+      <h2 class="display section__title ia__title" data-i18n="ia.titulo" data-reveal>
+        {t('ia.titulo', L)}
+      </h2>
+      <div class="ia__body" data-reveal>
+        <p class="copy ia__copy" data-i18n="ia.copy">{t('ia.copy', L)}</p>
+        <p class="meta ia__pasos" data-i18n="ia.pasos">{t('ia.pasos', L)}</p>
+
+        <div class="ia__acciones">
+          <button class="pill meta ia__btn" type="button" data-copiar-ia>
+            <span data-i18n="ia.copiar">{t('ia.copiar', L)}</span>
+          </button>
+          <span class="meta ia__stats">{libs.length} libs · markdown</span>
+        </div>
+
+        <details class="ia__details">
+          <summary class="meta" data-i18n="ia.preview">{t('ia.preview', L)}</summary>
+          <pre class="ia__preview" data-lenis-prevent data-prompt-ia data-en={promptIA.en} data-es={promptIA.es}>{promptIA[L]}</pre>
+        </details>
+
+        <p class="meta ia__enlaces">
+          <span data-i18n="ia.enlaces">{t('ia.enlaces', L)}</span>{' '}
+          <a class="link" href="/llms.txt" target="_blank">/llms.txt</a> ·
+          <a class="link" href="/llms-full.txt" target="_blank">/llms-full.txt</a> ·
+          <a class="link" href="/llms-full.es.txt" target="_blank">/llms-full.es.txt</a>
+        </p>
+      </div>
+    </div>
+  </section>
 
   <!-- ===== contacto: cierra el contenido, justo encima del pie ===== -->
   <section class="contact">
