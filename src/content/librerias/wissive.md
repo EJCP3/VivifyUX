@@ -1,6 +1,6 @@
 ---
 nombre: "Wissive"
-categoria: "components"
+categoria: "avatar"
 claim: 
   en: "Living, interactive emojis with voice and spring physics."
   es: "Emojis interactivos y vivos con sonido y físicas de resorte."
