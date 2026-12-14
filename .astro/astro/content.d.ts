@@ -148,9 +148,23 @@ declare module 'astro:content' {
   collection: "librerias";
   data: InferEntrySchema<"librerias">
 } & { render(): Render[".md"] };
+"affectui.md": {
+	id: "affectui.md";
+  slug: "affectui";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
 "animated-buttons.md": {
 	id: "animated-buttons.md";
   slug: "animated-buttons";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
+"animejs.md": {
+	id: "animejs.md";
+  slug: "animejs";
   body: string;
   collection: "librerias";
   data: InferEntrySchema<"librerias">
@@ -295,6 +309,13 @@ declare module 'astro:content' {
   collection: "librerias";
   data: InferEntrySchema<"librerias">
 } & { render(): Render[".md"] };
+"konva.md": {
+	id: "konva.md";
+  slug: "konva";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
 "lenis.md": {
 	id: "lenis.md";
   slug: "lenis";
@@ -309,9 +330,23 @@ declare module 'astro:content' {
   collection: "librerias";
   data: InferEntrySchema<"librerias">
 } & { render(): Render[".md"] };
+"lottie.md": {
+	id: "lottie.md";
+  slug: "lottie";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
 "lucide-animated.md": {
 	id: "lucide-animated.md";
   slug: "lucide-animated";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
+"lume.md": {
+	id: "lume.md";
+  slug: "lume";
   body: string;
   collection: "librerias";
   data: InferEntrySchema<"librerias">
@@ -358,6 +393,13 @@ declare module 'astro:content' {
   collection: "librerias";
   data: InferEntrySchema<"librerias">
 } & { render(): Render[".md"] };
+"ola.md": {
+	id: "ola.md";
+  slug: "ola";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
 "oneworks-avatar.md": {
 	id: "oneworks-avatar.md";
   slug: "oneworks-avatar";
@@ -389,6 +431,13 @@ declare module 'astro:content' {
 "react-bits.md": {
 	id: "react-bits.md";
   slug: "react-bits";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
+"shifty.md": {
+	id: "shifty.md";
+  slug: "shifty";
   body: string;
   collection: "librerias";
   data: InferEntrySchema<"librerias">
@@ -445,6 +494,13 @@ declare module 'astro:content' {
 "transitions.md": {
 	id: "transitions.md";
   slug: "transitions";
+  body: string;
+  collection: "librerias";
+  data: InferEntrySchema<"librerias">
+} & { render(): Render[".md"] };
+"two-js.md": {
+	id: "two-js.md";
+  slug: "two-js";
   body: string;
   collection: "librerias";
   data: InferEntrySchema<"librerias">
