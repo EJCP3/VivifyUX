@@ -125,6 +125,7 @@ export const CATEGORIAS = {
   engine: { en: 'engine', es: 'motor' },
   components: { en: 'components', es: 'componentes' },
   generators: { en: 'generators', es: 'generadores' },
+  avatar: { en: 'avatar', es: 'avatar' },
 } as const satisfies Record<string, Par>;
 
 export type Categoria = keyof typeof CATEGORIAS;

@@ -128,7 +128,7 @@ corresponde, `npm run dev` te lo dice con el nombre del campo.
 | Campo | Tipo | ¿Obligatorio? | Notas |
 | --- | --- | --- | --- |
 | `nombre` | texto | Sí | Como lo escribe su autor: `GSAP`, `Lenis`, `slot-text`. |
-| `categoria` | `scroll`, `text`, `transitions`, `effects`, `sound`, `engine`, `components` o `generators` | Sí | Una sola. Son las ocho del filtro; no se inventan nuevas en un PR de alta. |
+| `categoria` | `scroll`, `text`, `transitions`, `effects`, `sound`, `engine`, `components`, `generators` o `avatar` | Sí | Una sola. Son las nueve del filtro; no se inventan nuevas en un PR de alta. |
 | `claim` | `en` + `es` | Sí | Una línea en cada idioma, la que se lee bajo el título de la ficha. Sin punto final si es un lema. |
 | `descripcion` | `en` + `es` | Sí | Dos a cuatro frases por idioma: qué hace y por qué importa. Es el cuerpo de la ficha. |
 | `tips` | lista de `en` + `es` | No | Dos apuntes prácticos. La ficha no muestra el bloque hasta que los dos idiomas tengan texto, así que se puede dejar vacío y completarlo después. |

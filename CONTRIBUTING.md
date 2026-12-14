@@ -100,7 +100,7 @@ The fields are validated in [`src/content/config.ts`](src/content/config.ts): if
 | Field | Type | Required? | Notes |
 | --- | --- | --- | --- |
 | `nombre` | text | Yes | As the author writes it: `GSAP`, `Lenis`, `slot-text`. |
-| `categoria` | `scroll`, `text`, `transitions`, `effects`, `sound`, `engine`, `components` or `generators` | Yes | Only one. These are the eight in the filter; no new ones are invented in an addition PR. |
+| `categoria` | `scroll`, `text`, `transitions`, `effects`, `sound`, `engine`, `components`, `generators` or `avatar` | Yes | Only one. These are the nine in the filter; no new ones are invented in an addition PR. |
 | `claim` | `en` + `es` | Yes | One line per language, read under the card title. No period if it's a slogan. |
 | `descripcion` | `en` + `es` | Yes | Two to four sentences per language: what it does and why it matters. It is the body of the card. |
 | `tips` | list of `en` + `es` | No | Two practical tips. The card doesn't show the block until both languages have text, so it can be left empty and completed later. |
