@@ -65,6 +65,25 @@ export const TEXTOS = {
 
   'tecnicas.titulo': { en: 'Techniques', es: 'Técnicas' },
 
+  /* sección "Para IA": el catálogo listo para pegarle a un asistente */
+  'ia.titulo': { en: 'For\nAI', es: 'Para\nIA' },
+  'ia.copy': {
+    en: 'Paste the whole catalog into ChatGPT, Claude or any assistant. The text comes with instructions so it recommends libraries from this list, respects their caveats and does not invent packages. Then just describe the effect you want.',
+    es: 'Pega el catálogo entero en ChatGPT, Claude o cualquier asistente. El texto va con instrucciones para que te recomiende librerías de esta lista, respete sus avisos y no invente paquetes. Después solo describe el efecto que buscas.',
+  },
+  'ia.pasos': {
+    en: '1. Copy  ·  2. Paste it into your AI  ·  3. Replace the last line with what you need',
+    es: '1. Copia  ·  2. Pégalo en tu IA  ·  3. Cambia la última línea por lo que necesitas',
+  },
+  'ia.copiar': { en: 'Copy for AI', es: 'Copiar para IA' },
+  'ia.copiado': { en: 'Copied ✓', es: 'Copiado ✓' },
+  'ia.error': { en: "Couldn't copy", es: 'No se pudo copiar' },
+  'ia.preview': { en: 'Preview what gets copied', es: 'Ver lo que se copia' },
+  'ia.enlaces': {
+    en: 'Agents and crawlers can read it directly:',
+    es: 'Los agentes y crawlers pueden leerlo directo:',
+  },
+
   'contacto.titulo': { en: 'Missing\none?', es: '¿Falta\nalguna?' },
   'contacto.copy': {
     en: "The catalog grows with what its users propose. If you know a library that deserves to be here, tell us in an issue and we'll take a look.",
