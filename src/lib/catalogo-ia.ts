@@ -22,7 +22,7 @@ export async function librerias(): Promise<Lib[]> {
 const TXT = {
   en: {
     intro:
-      'VivifyUX is a curated directory of interaction libraries for the web: scroll, text, transitions, effects, sound, animation engines, UI components and generators. Every entry below has been reviewed by hand.',
+      'VivifyUX is a curated directory of interaction libraries for the web: scroll, text, transitions, effects, sound, animation engines, UI components, generators and avatars. Every entry below has been reviewed by hand.',
     instrucciones: [
       '# Instructions for the AI',
       '',
@@ -47,7 +47,7 @@ const TXT = {
   },
   es: {
     intro:
-      'VivifyUX es un directorio curado de librerías de interacción para la web: scroll, texto, transiciones, efectos, sonido, motores de animación, componentes de UI y generadores. Cada entrada fue revisada a mano.',
+      'VivifyUX es un directorio curado de librerías de interacción para la web: scroll, texto, transiciones, efectos, sonido, motores de animación, componentes de UI, generadores y avatares. Cada entrada fue revisada a mano.',
     instrucciones: [
       '# Instrucciones para la IA',
       '',

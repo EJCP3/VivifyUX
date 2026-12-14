@@ -1,6 +1,6 @@
 ---
 nombre: "@oreo-design/avatar"
-categoria: "components"
+categoria: "avatar"
 claim: 
   en: "Figma-method soft gradient avatars, generated on the fly."
   es: "Avatares con degradados suaves al estilo Figma, generados al instante."

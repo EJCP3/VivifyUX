@@ -1,6 +1,6 @@
 ---
 nombre: "OneWorks Avatar"
-categoria: "generators"
+categoria: "avatar"
 claim:
   en: "Bring your avatar to life."
   es: "Dale vida a tu avatar."

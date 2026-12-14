@@ -1,6 +1,6 @@
 ---
 nombre: "Open Bot Avatar"
-categoria: "components"
+categoria: "avatar"
 claim:
   en: "Interactive avatars for AI agents."
   es: "Avatares interactivos para agentes de IA."

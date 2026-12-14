@@ -4,7 +4,7 @@ const librerias = defineCollection({
   type: 'content',
   schema: ({ image }) => z.object({
     nombre: z.string(),
-    categoria: z.enum(['scroll', 'text', 'transitions', 'effects', 'sound', 'engine', 'components', 'generators']),
+    categoria: z.enum(['scroll', 'text', 'transitions', 'effects', 'sound', 'engine', 'components', 'generators', 'avatar']),
     
     claim: z.object({
       en: z.string(),
